@@ -1,0 +1,9 @@
+Feature,Display_Feature,Mean_Absolute_SHAP,Mean_SHAP,Direction,Economic_Interpretation
+India_VIX_Return,India VIX return,1.385627,-0.9992751,Lowers predicted failure risk,India VIX captures domestic equity-market uncertainty. A positive contribution suggests local volatility stress weakens gold's hedge role.
+USDINR_Return,USD/INR return,0.4294579,-0.3360574,Lowers predicted failure risk,USD/INR increases indicate INR depreciation. A positive contribution suggests external currency stress amplifies failure risk.
+DXY_Return,DXY return,0.38194612,-0.31599274,Lowers predicted failure risk,Dollar strength represents global dollar-liquidity pressure. A positive contribution means gold failure risk rises when dollar demand tightens.
+US_VIX_Return,US VIX return,0.33638176,-0.28471175,Lowers predicted failure risk,US VIX captures global volatility stress. A positive contribution indicates that risk-off shocks raise failure probability.
+US_10Y_Real_Yield_Change,US real yield change,0.32488388,-0.16288151,Lowers predicted failure risk,Rising real yields raise the opportunity cost of holding gold. A positive contribution supports the real-yield channel of gold failure.
+Fed_Balance_Sheet_Growth,Fed balance sheet growth,0.10835268,-0.02497754,Lowers predicted failure risk,Fed balance sheet growth proxies global liquidity. A negative contribution suggests liquidity expansion reduces failure risk.
+US_M2_Growth,US M2 growth,0.019772982,-0.0070073064,Lowers predicted failure risk,US M2 growth captures broad money liquidity. A negative contribution suggests easier liquidity supports gold's hedge function.
+Fed_Funds_Rate_Change,Fed funds change,0.010281365,-0.004252141,Lowers predicted failure risk,Fed policy-rate changes proxy monetary tightening. A positive contribution suggests policy tightening weakens gold's safe-haven role.

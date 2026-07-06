@@ -1,0 +1,13 @@
+Regime,Regime_Value,Gold_Failure_Rate
+Dollar_Stress_Regime,0,0.04032997250229148
+Dollar_Stress_Regime,1,0.05682859761686526
+High_VIX_Regime,0,0.03358778625954199
+High_VIX_Regime,1,0.07713498622589532
+Rising_Real_Yield_Regime,0,0.04317111459968603
+Rising_Real_Yield_Regime,1,0.046255506607929514
+Liquidity_Tightening_Regime,0,0.04496084869916646
+Liquidity_Tightening_Regime,1,0.03950617283950617
+INR_Depreciation_Regime,0,0.03758020164986251
+INR_Depreciation_Regime,1,0.06507791017415215
+Adverse_Global_Regime,0,0.03089887640449438
+Adverse_Global_Regime,1,0.05102040816326531

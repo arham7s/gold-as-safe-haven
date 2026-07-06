@@ -1,0 +1,9 @@
+Feature,Display_Feature,Mean_Absolute_SHAP,Mean_SHAP
+India_VIX_Return,India VIX return,1.6390914,-1.208881
+USDINR_Return,USD/INR return,0.42034218,-0.29594305
+DXY_Return,DXY return,0.37683776,-0.289699
+US_VIX_Return,US VIX return,0.33343825,-0.28605184
+US_10Y_Real_Yield_Change,US real yield change,0.29003203,-0.16318056
+Fed_Balance_Sheet_Growth,Fed balance sheet growth,0.16477995,-0.094734326
+US_M2_Growth,US M2 growth,0.03730234,-0.01724243
+Fed_Funds_Rate_Change,Fed funds change,0.0041918545,-0.0038945342

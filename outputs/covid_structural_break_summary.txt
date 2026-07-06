@@ -1,0 +1,33 @@
+                              OLS Regression Results                             
+=================================================================================
+Dep. Variable:     Gold_ETF_India_Return   R-squared:                       0.012
+Model:                               OLS   Adj. R-squared:                  0.011
+Method:                    Least Squares   F-statistic:                     4.295
+Date:                   Mon, 06 Jul 2026   Prob (F-statistic):           9.57e-05
+Time:                           09:17:49   Log-Likelihood:                 14153.
+No. Observations:                   4360   AIC:                        -2.829e+04
+Df Residuals:                       4352   BIC:                        -2.824e+04
+Df Model:                              7                                         
+Covariance Type:                     HAC                                         
+==================================================================================
+                     coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------
+Intercept          0.0005      0.000      3.715      0.000       0.000       0.001
+Nifty50_Return    -0.0403      0.028     -1.460      0.144      -0.094       0.014
+COVID_Dummy        0.0012      0.001      0.902      0.367      -0.001       0.004
+Nifty_x_COVID      0.0974      0.092      1.055      0.291      -0.084       0.278
+DXY_Return        -0.2142      0.044     -4.909      0.000      -0.300      -0.129
+US_VIX_Return      0.0031      0.002      1.307      0.191      -0.002       0.008
+DXY_x_COVID        0.1115      0.233      0.478      0.632      -0.345       0.568
+VIX_x_COVID        0.0038      0.015      0.257      0.797      -0.025       0.033
+==============================================================================
+Omnibus:                     1134.753   Durbin-Watson:                   2.147
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            40154.709
+Skew:                          -0.547   Prob(JB):                         0.00
+Kurtosis:                      17.827   Cond. No.                     1.22e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 5 lags and without small sample correction
+[2] The condition number is large, 1.22e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

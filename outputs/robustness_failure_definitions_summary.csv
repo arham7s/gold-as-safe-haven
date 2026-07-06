@@ -1,0 +1,13 @@
+Specification,Equity_Return,Equity_Display,Gold_Return,Gold_Display,Stress_Quantile,Stress_Label,Stress_Threshold,Observations,Failure_Events,Failure_Rate
+Nifty 50 / India Gold ETF / 5% stress,Nifty50_Return,Nifty 50,Gold_ETF_India_Return,India Gold ETF,0.05,5% stress,-0.015263587395613471,4360,91,0.020871559633027524
+Nifty 50 / India Gold ETF / 10% stress,Nifty50_Return,Nifty 50,Gold_ETF_India_Return,India Gold ETF,0.1,10% stress,-0.01057837469626988,4360,194,0.0444954128440367
+Nifty 50 / India Gold ETF / 15% stress,Nifty50_Return,Nifty 50,Gold_ETF_India_Return,India Gold ETF,0.15,15% stress,-0.008056866433644137,4360,299,0.06857798165137614
+Nifty 50 / USD Gold Futures / 5% stress,Nifty50_Return,Nifty 50,Gold_USD_Futures_Return,USD Gold Futures,0.05,5% stress,-0.015263587395613471,4360,109,0.025
+Nifty 50 / USD Gold Futures / 10% stress,Nifty50_Return,Nifty 50,Gold_USD_Futures_Return,USD Gold Futures,0.1,10% stress,-0.01057837469626988,4360,226,0.051834862385321104
+Nifty 50 / USD Gold Futures / 15% stress,Nifty50_Return,Nifty 50,Gold_USD_Futures_Return,USD Gold Futures,0.15,15% stress,-0.008056866433644137,4360,332,0.07614678899082569
+Sensex / India Gold ETF / 5% stress,Sensex_Return,Sensex,Gold_ETF_India_Return,India Gold ETF,0.05,5% stress,-0.015170989041895904,4360,92,0.02110091743119266
+Sensex / India Gold ETF / 10% stress,Sensex_Return,Sensex,Gold_ETF_India_Return,India Gold ETF,0.1,10% stress,-0.01070876901351178,4360,196,0.044954128440366975
+Sensex / India Gold ETF / 15% stress,Sensex_Return,Sensex,Gold_ETF_India_Return,India Gold ETF,0.15,15% stress,-0.00806934203628655,4360,302,0.06926605504587156
+Sensex / USD Gold Futures / 5% stress,Sensex_Return,Sensex,Gold_USD_Futures_Return,USD Gold Futures,0.05,5% stress,-0.015170989041895904,4360,115,0.026376146788990827
+Sensex / USD Gold Futures / 10% stress,Sensex_Return,Sensex,Gold_USD_Futures_Return,USD Gold Futures,0.1,10% stress,-0.01070876901351178,4360,229,0.05252293577981652
+Sensex / USD Gold Futures / 15% stress,Sensex_Return,Sensex,Gold_USD_Futures_Return,USD Gold Futures,0.15,15% stress,-0.00806934203628655,4360,336,0.07706422018348624
